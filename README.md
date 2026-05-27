@@ -8,12 +8,12 @@ and can be used from both **Command Line** and **Visual Studio Code**.
 
 ##  Functionalities
 
-✅ Assamese → Python transpilation  
-✅ CLI execution (`aspy_cli`)  
-✅ VS Code extension with syntax highlighting  
-✅ Output panel and input() UI  
-✅ Safe execution sandbox with timeout  
-✅ Sample Assamese programs included  
+Assamese → Python transpilation  
+CLI execution (`aspy_cli`)  
+ VS Code extension with syntax highlighting  
+ Output panel and input() UI  
+ Safe execution sandbox with timeout  
+ Sample Assamese programs included  
 
 ---
 
